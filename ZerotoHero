@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SatriaZeroToHero - Dari Nol Menjadi Hero</title>
+<meta name="description" content="Perjalanan Satria dari nol menjadi hero: streaming, belajar, dan membangun mimpi.">
+<style>
+:root{ --bg:#0f0f1a; --card:#1e1e32; --yellow:#ffcc00; --text:#fff; --muted:#ccc; --white:#fff; }
+body.light{ --bg:#f6f6f6; --card:#fff; --text:#111; --muted:#555; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);line-height:1.6;transition:.3s}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:99;display:flex;justify-content:space-between;align-items:center;padding:16px 6%;background:var(--bg);border-bottom:1px solid #3333}
+.logo{font-size:22px;font-weight:900}.logo span{color:var(--yellow)}
+nav{display:flex;gap:18px;align-items:center;font-weight:600;font-size:14px}
+nav a:hover{color:var(--yellow)}
+.btn{background:var(--yellow);color:#111;padding:12px 24px;border-radius:30px;font-weight:800;border:none;cursor:pointer;display:inline-block}
+.btn-o{background:transparent;color:var(--text);border:2px solid var(--text)}
+.badge{background:#ffcc0022;border:1px solid var(--yellow);color:var(--yellow);padding:6px 12px;border-radius:20px;font-size:12px;font-weight:700}
+.hero{padding:80px 6% 60px;text-align:center;background:linear-gradient(180deg,#1a1a35,#0f0f1a)}
+body.light .hero{background:#ffe98a;color:#111}
+.hero h1{font-size:52px;line-height:1.05;margin:15px 0}.hero h1 span{color:var(--yellow)}
+.hero p{max-width:650px;margin:0 auto 20px;color:var(--muted)}
+.stats{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stat{background:var(--card);padding:18px 24px;border-radius:14px;min-width:140px}.stat b{font-size:26px;color:var(--yellow);display:block}
+.section{padding:60px 6%;max-width:1200px;margin:auto}
+.section h2{font-size:32px;margin-bottom:8px}.section .sub{color:var(--muted);margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);padding:24px;border-radius:16px;border:1px solid #3332}
+.card h3{margin:10px 0}.card p{color:var(--muted);font-size:14px}
+.tag{display:inline-block;background:var(--yellow);color:#111;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:800}
+.timeline{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.step{background:var(--card);border-top:4px solid var(--yellow);padding:22px;border-radius:14px;width:230px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+th,td{padding:14px;text-align:left;border-bottom:1px solid #3332;font-size:14px}
+th{background:var(--yellow);color:#111}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.gallery div{height:160px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:40px;background:linear-gradient(135deg,#2b2b4a,#ffcc00)}
+input,textarea,select{width:100%;padding:13px;border-radius:10px;border:1px solid #8885;background:var(--card);color:var(--text);margin-bottom:12px}
+.faq{margin-bottom:10px;background:var(--card);border-radius:12px;padding:16px;cursor:pointer}
+.faq p{display:none;color:var(--muted);margin-top:8px}.faq.open p{display:block}
+footer{background:#08080f;color:#999;text-align:center;padding:40px 20px;font-size:14px}
+.float-wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:800;z-index:100;box-shadow:0 8px 20px #0005}
+@media(max-width:700px){.hero h1{font-size:34px} nav{display:none} #menuBtn{display:block!important}}
+#menuBtn{display:none;background:var(--yellow);border:none;padding:8px 14px;border-radius:8px;font-weight:800}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SATRIA<span>ZERO</span>TOHERO</div>
+  <nav id="nav">
+    <a href="#tentang">Tentang</a><a href="#perjalanan">Perjalanan</a><a href="#konten">Konten</a><a href="#jadwal">Jadwal Live</a><a href="#setup">Setup</a><a href="#blog">Blog</a><a href="#faq">FAQ</a>
+    <button class="btn" onclick="toggleTheme()">🌙 / ☀️ Mode</button>
+  </nav>
+  <button id="menuBtn" onclick="document.getElementById('nav').style.display=document.getElementById('nav').style.display==='flex'?'none':'flex'">☰ Menu</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="badge">🔥 LIVE SETIAP HARI • DARI NOL UNTUK JADI HERO</span>
+  <h1>Semua Hero<br><span>Berawal Dari Nol.</span></h1>
+  <p>Halo, aku <b>Satria</b>. Anak biasa dari Jakarta yang mulai dari HP kentang, laptop 4 jutaan, dan 0 penonton. Website ini adalah bukti perjalananku — dan tempat kamu mulai perjalananmu juga.</p>
+  <a href="#perjalanan" class="btn">Mulai Perjalanan 🚀</a>
+  <a href="https://tiktok.com" target="_blank" class="btn btn-o">Nonton Live TikTok</a>
+  <div class="stats">
+    <div class="stat"><b id="count1">0</b> Hari Konsisten</div>
+    <div class="stat"><b>0 → 10K</b> Target Followers</div>
+    <div class="stat"><b>100%</b> Dari Nol</div>
+    <div class="stat"><b>4 Jt</b> Budget Setup Awal</div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section class="section" id="tentang">
+  <h2>👋 Tentang Satria</h2><p class="sub">Bukan sultan, bukan anak orang kaya. Cuma anak yang nggak mau menyerah.</p>
+  <div class="grid">
+    <div class="card"><h3>🎮 Streamer</h3><p>Live game, ngobrol, jualan, dan sharing tips streaming budget murah. OBS, TikTok Live, Shopee Live.</p></div>
+    <div class="card"><h3>💻 Content Creator</h3><p>Bikin konten edukasi: cara mulai dari nol, editing di HP, dan cara bangun personal branding.</p></div>
+    <div class="card"><h3>📚 Pembelajar</h3><p>Belajar coding, desain, public speaking, dan mindset disiplin tiap hari.</p></div>
+  </div>
+  <br>
+  <div class="card" style="text-align:left"><h3>🎯 Visi & Misi</h3><p><b>Visi:</b> Membuktikan anak biasa bisa sukses dari karya.<br><b>Misi:</b> 1) Konsisten 1 konten per hari. 2) Bantu 1000 orang mulai dari nol. 3) Bangun komunitas ZeroToHero Indonesia.</p></div>
+</section>
+
+<!-- PERJALANAN -->
+<section class="section" id="perjalanan">
+  <h2>🗺️ Perjalanan Zero To Hero</h2><p class="sub">Klik tiap tahap untuk lihat detailnya.</p>
+  <div class="timeline">
+    <div class="step" onclick="alert('Fase 0: Berani mulai walau HP kentang, mic seadanya, dan malu. Kuncinya: START!')"><h3>LEVEL 0 - NOL</h3><p>Mulai, walau belum sempurna.</p><span class="tag">SELESAI</span></div>
+    <div class="step" onclick="alert('Fase 1: Konsisten 30 hari live + upload. Jangan lihat viewers, lihat progres.')"><h3>LEVEL 1 - KONSISTEN</h3><p>Live & upload tiap minggu.</p><span class="tag">ON PROGRESS</span></div>
+    <div class="step"><h3>LEVEL 2 - UPGRADE</h3><p>Upgrade skill editing, speaking, setup.</p></div>
+    <div class="step"><h3>LEVEL 3 - MONETISASI</h3><p>Dari hobi jadi penghasilan.</p></div>
+    <div class="step"><h3>LEVEL 4 - HERO</h3><p>Bantu orang lain jadi hero juga.</p></div>
+  </div>
+</section>
+
+<!-- KONTEN -->
+<section class="section" id="konten">
+  <h2>🔥 Konten Terbaru</h2><p class="sub">Filter berdasarkan kategori.</p>
+  <div style="margin-bottom:20px">
+    <button class="btn" onclick="filterKonten('all')">Semua</button>
+    <button class="btn btn-o" onclick="filterKonten('gaming')">Gaming</button>
+    <button class="btn btn-o" onclick="filterKonten('edukasi')">Edukasi</button>
+    <button class="btn btn-o" onclick="filterKonten('vlog')">Vlog</button>
+  </div>
+  <div class="grid" id="kontenGrid">
+    <div class="card" data-cat="gaming"><span class="tag">GAMING</span><h3>Streaming Game Pakai Laptop 4 Jutaan? Bisa!</h3><p>Setting OBS paling ringan biar nggak lag. Bukti nyata.</p><a href="#" style="color:var(--yellow);font-weight:700">Tonton →</a></div>
+    <div class="card" data-cat="edukasi"><span class="tag">EDUKASI</span><h3>3 Setting OBS Buat Pemula</h3><p>720p 30fps, bitrate 2500, encoder x264. Dijamin lancar.</p><a href="#" style="color:var(--yellow);font-weight:700">Baca →</a></div>
+    <div class="card" data-cat="vlog"><span class="tag">VLOG</span><h3>Sehari Jadi Streamer Dari Nol</h3><p>Bangun tidur, setup, live, evaluasi. Ini rutinku.</p><a href="#" style="color:var(--yellow);font-weight:700">Tonton →</a></div>
+    <div class="card" data-cat="edukasi"><span class="tag">EDUKASI</span><h3>Cara Cek BSU 2026 di HP</h3><p>Tutorial cek NIK di bsu.kemnaker.go.id tanpa kena hoax.</p><a href="#" style="color:var(--yellow);font-weight:700">Baca →</a></div>
+  </div>
+</section>
+
+<!-- JADWAL -->
+<section class="section" id="jadwal">
+  <h2>📅 Jadwal Live Mingguan</h2><p class="sub">WIB - Jakarta. Jadwal bisa berubah, cek TikTok untuk update.</p>
+  <table>
+    <tr><th>Hari</th><th>Jam</th><th>Konten</th><th>Platform</th></tr>
+    <tr><td>Senin</td><td>19.00 - 21.00</td><td>Ngobrol + Q&A Zero To Hero</td><td>TikTok Live</td></tr>
+    <tr><td>Rabu</td><td>19.00 - 21.00</td><td>Streaming Game Santai</td><td>TikTok / YouTube</td></tr>
+    <tr><td>Jumat</td><td>20.00 - 22.00</td><td>Live Jualan / Sharing Tips</td><td>Shopee / TikTok</td></tr>
+    <tr><td>Minggu</td><td>16.00 - 18.00</td><td>Vlog + Evaluasi Mingguan</td><td>YouTube</td></tr>
+  </table>
+</section>
+
+<!-- SETUP -->
+<section class="section" id="setup">
+  <h2>💻 Setup Budget 4 Jutaan</h2><p class="sub">Ini setup yang aku pakai. Bukan yang termahal, tapi yang paling berani mulai.</p>
+  <div class="grid">
+    <div class="card"><h3>Laptop</h3><p>Axioo Hype 5 / Advan Workplus - Ryzen 5, RAM 8GB, SSD 256GB. Harga ± Rp4,5jt.</p></div>
+    <div class="card"><h3>Mic</h3><p>Mic clip-on / Fifine K688 - Harga ± Rp150rb. Suara jernih itu lebih penting dari kamera mahal.</p></div>
+    <div class="card"><h3>Lighting</h3><p>Ring light 10 inch + lampu belajar. Harga ± Rp100rb. Bikin wajah terang di live.</p></div>
+    <div class="card"><h3>Internet</h3><p>WiFi 5GHz / LAN, Upload min 20 Mbps. Kalau nggak ada, tethering HP + paket unlimited.</p></div>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section class="section">
+  <h2>📸 Galeri Perjalanan</h2><p class="sub">Dari setup pertama sampai sekarang.</p>
+  <div class="gallery"><div>🎮</div><div>💻</div><div>🎙️</div><div>🔥</div><div>📈</div><div>🏆</div></div>
+</section>
+
+<!-- BLOG -->
+<section class="section" id="blog">
+  <h2>📝 Blog Zero To Hero</h2>
+  <div class="grid">
+    <div class="card"><small>10 Des 2026 • 3 menit baca</small><h3>Hari Pertama: 0 Penonton, Tapi Tetap Live</h3><p>Rasanya malu, sepi, tapi aku belajar kalau semua hero pernah di fase ini.</p><button class="btn" onclick="alert('Cerita lengkapnya akan segera tayang!')">Baca Selengkapnya</button></div>
+    <div class="card"><small>8 Des 2026 • 4 menit baca</small><h3>Kenapa Laptop 4 Jutaan Cukup Buat Mulai?</h3><p>Banyak yang nunggu punya PC 20jt baru mulai. Padahal yang penting mulai dulu.</p><button class="btn" onclick="alert('Cerita lengkapnya akan segera tayang!')">Baca Selengkapnya</button></div>
+    <div class="card"><small>5 Des 2026 • 2 menit baca</small><h3>5 Kebiasaan Biar Konsisten</h3><p>Bangun jam 6, olahraga 10 menit, 1 konten per hari, evaluasi malam.</p><button class="btn" onclick="alert('Cerita lengkapnya akan segera tayang!')">Baca Selengkapnya</button></div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="section">
+  <h2>💬 Kata Mereka</h2>
+  <div class="grid">
+    <div class="card"><p>"Gara-gara nonton Satria, aku berani live pertama kali. Sekarang udah 100 followers!"</p><b>- Raka, Jakarta</b></div>
+    <div class="card"><p>"Tips OBS-nya ngena banget buat laptop kentang kayak punya ku."</p><b>- Sinta, Bandung</b></div>
+    <div class="card"><p>"Semangatnya nular. Dari nol itu bukan aib, tapi awal."</p><b>- Dimas, Surabaya</b></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <h2>❓ FAQ</h2>
+  <div class="faq" onclick="this.classList.toggle('open')"><b>Apakah perlu laptop mahal buat mulai streaming?</b><p>Tidak. Mulai dari yang kamu punya. Aku mulai dari laptop 4 jutaan dan HP.</p></div>
+  <div class="faq" onclick="this.classList.toggle('open')"><b>Jam berapa Satria live?</b><p>Senin, Rabu, Jumat malam, dan Minggu sore. Cek jadwal di atas.</p></div>
+  <div class="faq" onclick="this.classList.toggle('open')"><b>Bagaimana cara gabung komunitas?</b><p>Isi form di bawah, nanti aku invite ke grup WhatsApp / Discord ZeroToHero.</p></div>
+</section>
+
+<!-- NEWSLETTER + KONTAK -->
+<section class="section">
+  <div class="grid">
+    <div class="card" style="text-align:left"><h2>📩 Gabung Komunitas ZeroToHero</h2><p>Dapat tips streaming, info BSU, dan motivasi tiap minggu. Gratis!</p><input type="text" id="nama" placeholder="Nama kamu"><input type="email" placeholder="Email / No WA"><button class="btn" onclick="gabung()">Gabung Sekarang</button><p id="hasilGabung" style="margin-top:10px;color:#22c55e;font-weight:700"></p></div>
+    <div class="card" style="text-align:left"><h2>📞 Kontak</h2><p>📍 Jakarta, Indonesia<br>📧 halo@satriazerotohero.id<br>📱 TikTok: @satriazerotohero<br>▶️ YouTube: SatriaZeroToHero<br>📸 Instagram: @satriazerotohero</p><button class="btn" onclick="alert('Terima kasih sudah mampir!')">Kirim Pesan</button></div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo" style="color:white">SATRIA<span>ZERO</span>TOHERO</div>
+  <p style="margin:12px 0">Dari Nol Menjadi Hero • Dibuat dengan semangat di Jakarta</p>
+  <p>© 2026 SatriaZeroToHero. Semua hak dilindungi. | <a href="#">Privacy Policy</a> | <a href="#">Syarat & Ketentuan</a></p>
+</footer>
+
+<a href="https://wa.me/6281234567890" target="_blank" class="float-wa">💬 Chat WA</a>
+
+<script>
+function toggleTheme(){ document.body.classList.toggle('light'); }
+function filterKonten(cat){
+  document.querySelectorAll('#kontenGrid .card').forEach(c=>{
+    c.style.display = (cat==='all' || c.dataset.cat===cat) ? 'block' : 'none';
+  });
+}
+function gabung(){
+  const nama=document.getElementById('nama').value || 'Hero Baru';
+  document.getElementById('hasilGabung').innerText = 'Selamat datang, '+nama+'! Cek WA/Email kamu ya 🔥';
+}
+// Animasi angka
+let n=0; setInterval(()=>{ if(n<127){ n++; document.getElementById('count1').innerText=n; } },30);
+</script>
+</body>
+</html>
